@@ -1,0 +1,114 @@
+:root {
+  /* === Typography === */
+  /* Fonts */
+  --font-family-base:
+    "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial,
+    sans-serif;
+  --font-family-heading:
+    "Montserrat", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Arial, sans-serif;
+
+  /* Font size scale */
+  --text-xs: 0.75rem;    /* 12px */
+  --text-sm: 0.875rem;   /* 14px */
+  --text-base: 1rem;     /* 16px */
+  --text-lg: 1.25rem;    /* 20px */
+  --text-xl: 1.5rem;     /* 24px */
+  --text-2xl: 2rem;      /* 32px */
+  --text-3xl: 2.5rem;    /* 40px */
+  --text-4xl: 3rem;      /* 48px */
+
+  /* Line heights */
+  --leading-tight: 1.2;
+  --leading-base: 1.5;
+  --leading-loose: 1.8;
+
+  /* Font weights */
+  --fw-extralight: 200;
+  --fw-light: 300;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-extrabold: 800;
+
+  /* === Colors === */
+  /* Surfaces & Neutrals */
+  --color-bg: #f8f9fa;
+  --color-bg-rgb: 248, 249, 250;
+
+  --color-white: #ffffff;
+  --color-white-rgb: 255, 255, 255;
+
+  --color-border: #e3e3e3;
+  --color-border-rgb: 227, 227, 227;
+
+  --color-text: #202124;
+  --color-text-rgb: 32, 33, 36;
+
+  --color-text-muted: #5f6368;
+  --color-text-muted-rgb: 95, 99, 104;
+
+  /* Brand Accents */
+  --color-primary: #0b57d0;
+  --color-primary-rgb: 11, 87, 208;
+
+  --color-primary-container: #d3e3fd;
+  --color-primary-container-rgb: 211, 227, 253;
+
+  --color-secondary-container: #fce8e6;
+  --color-secondary-container-rgb: 252, 232, 230;
+
+  /* Status Colors */
+  --color-success: #188038;
+  --color-success-rgb: 24, 128, 56;
+
+  --color-warning: #b06000;
+  --color-warning-rgb: 176, 96, 0;
+
+  --color-error: #d93025;
+  --color-error-rgb: 217, 48, 37;
+
+  /* === Spacing Scale === */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-6: 1.5rem;   /* 24px */
+  --space-8: 2rem;     /* 32px */
+  --space-12: 3rem;    /* 48px */
+  --space-16: 4rem;    /* 64px */
+  --space-20: 5rem;    /* 80px */
+  --space-24: 6rem;    /* 96px */
+  --space-30: 7.5rem;  /* 120px */
+
+  /* === Layout & Grid === */
+  --container-width: 1440px;
+  --container-padding: var(--space-16);/* 64px */
+  --grid-gap: var(--space-6);          /* 24px */
+  --section-gap: var(--space-24);      /* 96px */
+
+  /* === Border Radius === */
+  --radius-sm: 0.5rem;   /* 8px */
+  --radius-md: 1rem;     /* 16px */
+  --radius-lg: 1.5rem;   /* 24px */
+  --radius-pill: 100px;
+  --radius-full: 50%;
+
+  /* === Borders & Shadows === */
+  --border-base: 1px solid var(--color-border);
+  --shadow-none: none;
+  --shadow-hover: 0 6px 24px rgba(var(--color-text-rgb), 0.08);
+
+  /* === Transitions === */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.25s ease;
+  --transition-slow: 0.4s ease;
+
+  /* === Z-index Scale === */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-header: 300;
+  --z-modal: 500;
+  --z-toast: 600;
+}

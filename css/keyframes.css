@@ -1,0 +1,13 @@
+@keyframes new {
+  from {}
+
+  50% {
+    left: 0;
+  }
+
+  90% {
+    left: 300px;
+  }
+
+  to {}
+}
